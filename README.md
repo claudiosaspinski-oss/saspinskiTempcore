@@ -1,3 +1,4 @@
+[desenhos.pdf](https://github.com/user-attachments/files/35646932/desenhos.pdf)
 ## Download
 
 [Baixar a versão mais recente](https://github.com/claudiosaspinski-oss/saspinskiTempcore/releases/download/v1.0.0/TempcorePortugues.jar)
