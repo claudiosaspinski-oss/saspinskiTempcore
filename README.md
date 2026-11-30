@@ -1,6 +1,6 @@
 ## Download
 
-[Baixar a versão mais recente](https://github.com/OWNER/REPO/releases/latest)
+[Baixar a versão mais recente](https://github.com/claudiosaspinski-oss/saspinskiTempcore/releases/download/v1.0.0/TempcorePortugues.jar)
 
 
 **Descrição do Programa**
