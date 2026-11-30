@@ -1,3 +1,8 @@
+## Download
+
+[Baixar a versão mais recente](https://github.com/OWNER/REPO/releases/latest)
+
+
 **Descrição do Programa**
 
 Calcula por diferenças finitas o fluxo de calor por condução no aço, a partir de um brusco resfriamento com água em sua superfície. A maior incerteza está na estimativa do coeficiente *h* de troca térmica por convecção, função da vazão e turbulência do fluxo de água. O programa calcula um *h* (basta que o usuário digite *0* para esse item), de acordo com a vazão de água, a velocidade da barra e o diâmetro dos tubos. Assume-se que quanto maior for a velocidade da água em relação à da barra nos tubos (elas tem o mesmo sentido) maior é a troca térmica por convecção. Essa estimativa foi calibrada experimentalmente para alguns diâmetros de vergalhão, variando a vazão de água. 
